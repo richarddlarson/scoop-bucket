@@ -1,19 +1,19 @@
 {
-    "version": "0.2.0",
+    "version": "0.3.0",
     "description": "Fast terminal disk-usage visualizer with cushion treemaps",
     "homepage": "https://github.com/richarddlarson/tmdu",
     "license": "MIT",
     "##": "Written by tmdu's publish workflow for each release (spec 16 §4).",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/richarddlarson/tmdu/releases/download/v0.2.0/tmdu-0.2.0-x86_64-windows.zip",
-            "hash": "50cfbe267fa3f53d6e2e97b65ff0545dad85c7979a04017043b2675d5b03f645",
-            "extract_dir": "tmdu-0.2.0-x86_64-windows"
+            "url": "https://github.com/richarddlarson/tmdu/releases/download/v0.3.0/tmdu-0.3.0-x86_64-windows.zip",
+            "hash": "ffeadd28d20740d80fe172084e024da2c77574c1eb1809ab018c006de787f75e",
+            "extract_dir": "tmdu-0.3.0-x86_64-windows"
         },
         "arm64": {
-            "url": "https://github.com/richarddlarson/tmdu/releases/download/v0.2.0/tmdu-0.2.0-aarch64-windows.zip",
-            "hash": "a0d4b32732db4afb780f19bf7c52d80a8521817150f73d761733a2c52511458e",
-            "extract_dir": "tmdu-0.2.0-aarch64-windows"
+            "url": "https://github.com/richarddlarson/tmdu/releases/download/v0.3.0/tmdu-0.3.0-aarch64-windows.zip",
+            "hash": "49ce7b4e7b392462d46c8c028ebcd642942d24041437c010f620b52f20d64174",
+            "extract_dir": "tmdu-0.3.0-aarch64-windows"
         }
     },
     "bin": "tmdu.exe",
